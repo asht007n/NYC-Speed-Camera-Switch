@@ -1,0 +1,37 @@
+check,design,change,ci_low,ci_high,log_effect,se,p_value
+People injured,"camera vs comparison, new hours",-0.0921752,-0.162909,-0.017862,-0.0967038,0.0407908,0.0177532
+People injured,"camera vs comparison, old hours",0.00787518,-0.046617,0.0645908,0.00784434,0.028331,0.781871
+People injured,"new vs old hours, camera streets",-0.119423,-0.179877,-0.0550374,-0.127177,0.036034,0.000416546
+People injured,triple difference,-0.0992686,-0.181065,-0.0103232,-0.104548,0.0486734,0.0317173
+All reported crashes,"camera vs comparison, new hours",-0.0500518,-0.0874806,-0.0101373,-0.0513478,0.020622,0.0127759
+All reported crashes,"camera vs comparison, old hours",-0.00390243,-0.0362513,0.0301098,-0.00391007,0.0168833,0.816853
+All reported crashes,"new vs old hours, camera streets",-0.0360804,-0.0725003,0.00387242,-0.0367474,0.020147,0.0681566
+All reported crashes,triple difference,-0.0463302,-0.0933986,0.00450382,-0.0474378,0.0259806,0.067866
+Nights only,"camera vs comparison, new hours",-0.10771,-0.186777,-0.0197677,-0.113964,0.0475557,0.0165554
+Nights only,"camera vs comparison, old hours",-0.0182948,-0.0619849,0.0280216,-0.0184642,0.0235068,0.432171
+Nights only,"new vs old hours, camera streets",-0.113522,-0.176902,-0.0450671,-0.120499,0.0380111,0.0015238
+Nights only,triple difference,-0.0910817,-0.179366,0.006329,-0.0955001,0.0516264,0.0643382
+Weekend days only,"camera vs comparison, new hours",-0.0719584,-0.154048,0.015026,-0.0746787,0.0468283,0.110771
+Weekend days only,"camera vs comparison, old hours",-0.0182948,-0.0619849,0.0280216,-0.0184642,0.0235068,0.432171
+Weekend days only,"new vs old hours, camera streets",-0.0678631,-0.141383,0.0121262,-0.0702756,0.042133,0.0953264
+Weekend days only,triple difference,-0.0546637,-0.149951,0.0506576,-0.0562146,0.0534032,0.292504
+Within an eighth of a mile,"camera vs comparison, new hours",-0.0669493,-0.141655,0.0119845,-0.0692958,0.0418893,0.0980749
+Within an eighth of a mile,"camera vs comparison, old hours",-0.026065,-0.0839481,0.0361279,-0.0264107,0.0311704,0.396827
+Within an eighth of a mile,"new vs old hours, camera streets",-0.0605578,-0.138318,0.0218436,-0.062469,0.043776,0.153576
+Within an eighth of a mile,triple difference,-0.0419785,-0.137424,0.0610092,-0.042885,0.0531694,0.419912
+Comparison far from all cameras,"camera vs comparison, new hours",-0.0816494,-0.159673,0.00239368,-0.0851761,0.044931,0.0579984
+Comparison far from all cameras,"camera vs comparison, old hours",-0.0196443,-0.078462,0.0444222,-0.0198398,0.0318175,0.532922
+Comparison far from all cameras,"new vs old hours, camera streets",-0.0913608,-0.143781,-0.0353809,-0.0958072,0.0304977,0.00168112
+Comparison far from all cameras,triple difference,-0.0632476,-0.164051,0.0469845,-0.0653363,0.057611,0.256755
+Two years each side,"camera vs comparison, new hours",-0.0539553,-0.105645,0.00120969,-0.0554654,0.0287284,0.0535226
+Two years each side,"camera vs comparison, old hours",-0.0134933,-0.051872,0.0267194,-0.0135851,0.0203525,0.504458
+Two years each side,"new vs old hours, camera streets",-0.0803537,-0.125235,-0.0332477,-0.0837662,0.0251963,0.000885654
+Two years each side,triple difference,-0.0410154,-0.100397,0.0222617,-0.0418803,0.0327653,0.201182
+"Fake switch, August 2021","camera vs comparison, new hours",0.0733133,-0.0107339,0.162712,0.0707504,0.0418215,0.0906987
+"Fake switch, August 2021","camera vs comparison, old hours",0.00534061,-0.0532111,0.0659403,0.0053264,0.0302245,0.860115
+"Fake switch, August 2021","new vs old hours, camera streets",0.00808388,-0.0620247,0.085143,0.00805138,0.0367582,0.826622
+"Fake switch, August 2021",triple difference,0.0676116,-0.0291429,0.17597,0.065424,0.0491639,0.183277
+"Fake switch, August 2023","camera vs comparison, new hours",-0.0110016,-0.0696535,0.0514569,-0.0110625,0.0308803,0.720164
+"Fake switch, August 2023","camera vs comparison, old hours",0.00799307,-0.0380061,0.054778,0.00796129,0.0234725,0.734477
+"Fake switch, August 2023","new vs old hours, camera streets",-0.00647355,-0.0584253,0.0492494,-0.00649459,0.0275487,0.813627
+"Fake switch, August 2023",triple difference,-0.018844,-0.0869547,0.0552795,-0.0190238,0.0366563,0.603776

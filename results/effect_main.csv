@@ -1,0 +1,5 @@
+design,change,ci_low,ci_high,log_effect,se,p_value
+"camera vs comparison, new hours",-0.0903427,-0.149884,-0.0284798,-0.0946874,0.0340461,0.00541669
+"camera vs comparison, old hours",-0.0182948,-0.0619849,0.0280216,-0.0184642,0.0235068,0.432171
+"new vs old hours, camera streets",-0.0913608,-0.143781,-0.0353809,-0.0958072,0.0304977,0.00168112
+triple difference,-0.0733907,-0.145974,0.00286081,-0.0762232,0.0410844,0.0635554

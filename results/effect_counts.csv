@@ -1,0 +1,9 @@
+group,hours,period,injury_crashes
+camera,new,before,3554
+camera,new,after,3366
+camera,old,before,5528
+camera,old,after,5762
+comparison,new,before,4057
+comparison,new,after,4224
+comparison,old,before,6623
+comparison,old,after,7032

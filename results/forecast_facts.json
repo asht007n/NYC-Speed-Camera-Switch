@@ -1,0 +1,22 @@
+{
+  "corners": 43145,
+  "chosen_model": "Boosted trees",
+  "credibility_weight": 0.841497,
+  "gain_over_credibility": {
+    "gain": 0.0633372,
+    "ci_low": 0.0588211,
+    "ci_high": 0.0681581
+  },
+  "test_injury_crashes": 30747,
+  "share_of_corners_with_none": 0.651779,
+  "eligible_corners_backtest": 4924,
+  "eligible_corners_now": 5323,
+  "sites_by_borough": {
+    "MN": 32,
+    "QN": 28,
+    "BK": 23,
+    "BX": 16,
+    "ST": 1
+  },
+  "sites_forecast_total": 493.87
+}

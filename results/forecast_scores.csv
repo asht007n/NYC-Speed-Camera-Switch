@@ -1,0 +1,11 @@
+stage,method,deviance_explained,captured,actual_to_expected
+validation,Last year's count,-1.99061,0.091957,0.936998
+validation,Three-year average,-0.374383,0.100676,0.961777
+validation,Credibility average,0.445023,0.100676,0.961778
+validation,Poisson regression,0.495314,0.102603,0.943928
+validation,Boosted trees,0.502477,0.103419,0.936399
+test,Last year's count,-2.05954,0.0927895,1.00405
+test,Three-year average,-0.319873,0.0967249,0.968602
+test,Credibility average,0.452634,0.0967249,0.968603
+test,Poisson regression,0.506383,0.0979283,1.01256
+test,Boosted trees,0.515971,0.0984486,1.00261
