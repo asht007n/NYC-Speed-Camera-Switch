@@ -26,7 +26,8 @@ def test_crashes_are_labelled_by_distance_along_the_same_street():
         "corridor": ["QN|MAINST", "QN|MAINST", "QN|LOSTST"], "x": [0.0, 3000.0, 0.0], "y": 0.0,
         "steady": [True, False, True]})
     crashes = pd.DataFrame({
-        "street_corridor": ["QN|MAINST", "QN|MAINST", "QN|MAINST", "QN|SIDEST", "QN|SIDEST", "QN|LOSTST"],
+        "street_corridor": ["QN|MAINST", "QN|MAINST", "QN|MAINST",
+                            "QN|SIDEST", "QN|SIDEST", "QN|LOSTST"],
         "cross_corridor": [None, None, None, None, "QN|MAINST", None],
         "x": [100.0, 1500.0, 3100.0, 100.0, 100.0, 10.0], "y": 0.0})
     labels = design.label_stretches(crashes, sites, skip_corridors={"QN|LOSTST"})["group"]

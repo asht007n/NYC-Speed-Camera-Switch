@@ -61,7 +61,8 @@ def switch_check():
     ax.xaxis.set_major_locator(mdates.YearLocator())
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
     ax.grid(axis="x", visible=False)
-    save(fig, "01_switch.png", "Night and weekend tickets jumped from almost none to 384,000 in a month")
+    save(fig, "01_switch.png",
+         "Night and weekend tickets jumped from almost none to 384,000 in a month")
 
 
 def main_effect():
@@ -115,7 +116,9 @@ def sensitivity():
 
 def by_quarter():
     table = read("effect_by_quarter")
-    dates = [pd.Timestamp("2022-09-15") + pd.DateOffset(months=3 * int(q)) for q in table["quarter"]]
+    # Quarter 0 is August to October 2022, plotted at its middle
+    dates = [pd.Timestamp("2022-09-15") + pd.DateOffset(months=3 * int(q))
+             for q in table["quarter"]]
     fig, ax = plt.subplots(figsize=(9, 3.8))
     before = table["quarter"] < 0
     for rows, color, label in [(before, MUTED, "Before the switch"), (~before, ORANGE, "After")]:
@@ -129,7 +132,8 @@ def by_quarter():
     ax.set_ylabel("Change vs the year before (%)")
     ax.grid(axis="x", visible=False)
     ax.legend(frameon=False, ncol=2, loc="upper right")
-    save(fig, "04_by_quarter.png", "Quarter by quarter: below zero after the switch, but noisy before it")
+    save(fig, "04_by_quarter.png",
+         "Quarter by quarter: below zero after the switch, but noisy before it")
 
 
 def forecast_quality():
@@ -146,7 +150,8 @@ def forecast_quality():
     left.grid(axis="y", visible=False)
     top = groups[["forecast", "actual"]].max().max() * 1.15
     right.plot([0.1, top], [0.1, top], color=MUTED, lw=1, ls="--")
-    right.scatter(groups["forecast"], groups["actual"], color=ORANGE, s=48, edgecolor="white", zorder=3)
+    right.scatter(groups["forecast"], groups["actual"], color=ORANGE, s=48,
+                  edgecolor="white", zorder=3)
     right.set_xscale("log")
     right.set_yscale("log")
     ticks = [0.1, 0.3, 1, 3, 10]
@@ -156,7 +161,8 @@ def forecast_quality():
     right.set_xlabel("Forecast injury crashes per corner")
     right.set_ylabel("Actual")
     right.set_title("Forecast vs actual, ten groups of corners")
-    save(fig, "05_forecast.png", "Forecasts for August 2025 to July 2026, a year the model never saw")
+    save(fig, "05_forecast.png",
+         "Forecasts for August 2025 to July 2026, a year the model never saw")
 
 
 def site_map():
@@ -176,7 +182,8 @@ def site_map():
     ax.set_aspect("equal")
     ax.axis("off")
     ax.legend(frameon=False, loc="upper left", fontsize=11, markerscale=1.5)
-    save(fig, "06_candidate_sites.png", "100 corners with high forecasts, a school nearby and no camera")
+    save(fig, "06_candidate_sites.png",
+         "100 corners with high forecasts, a school nearby and no camera")
 
 
 def main():

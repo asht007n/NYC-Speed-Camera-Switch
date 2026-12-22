@@ -12,7 +12,6 @@ from scipy.spatial import cKDTree
 from cameras.streets import clean_street, street_key, to_meters
 
 QUARTER_MILE = 402.3  # meters
-SWITCH = pd.Timestamp("2022-08-01")
 
 
 def highway_names(segments):

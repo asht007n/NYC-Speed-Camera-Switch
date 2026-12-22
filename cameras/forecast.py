@@ -35,7 +35,8 @@ def yearly_counts(crashes, corner_ids, first="2020-08-01", years=6):
     """Injury crashes per corner (rows) and study year (columns 1, 2, ...)."""
     near = crashes[~crashes["on_highway"] & (crashes["corner_distance"] <= MAX_DISTANCE)]
     start = pd.Timestamp(first)
-    months = (near["crash_date"].dt.year - start.year) * 12 + near["crash_date"].dt.month - start.month
+    dates = near["crash_date"]
+    months = (dates.dt.year - start.year) * 12 + dates.dt.month - start.month
     near = near.assign(year=months // 12 + 1)
     near = near[near["year"].between(1, years)]
 
@@ -68,8 +69,8 @@ def make_inputs(table, counts, activity, target):
     x["new_hours_3yr"] = counts["injury_new_hours"][past].sum(axis=1)
     # Injury crashes at other corners within a quarter mile
     xy = table[["x", "y"]].to_numpy()
-    neighbors = cKDTree(xy).sparse_distance_matrix(cKDTree(xy), QUARTER_MILE, output_type="coo_matrix")
-    links = neighbors.tocsr()
+    tree = cKDTree(xy)
+    links = tree.sparse_distance_matrix(tree, QUARTER_MILE, output_type="coo_matrix").tocsr()
     links.data[:] = 1
     around = links @ x["injury_3yr"].to_numpy() - x["injury_3yr"].to_numpy() * links.diagonal()
     x["around_3yr"] = around
